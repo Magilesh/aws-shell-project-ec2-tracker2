@@ -1,0 +1,12 @@
+#!/bin/bash
+
+###########
+
+# Author : Magilesh
+# date : 10/01/2026
+# This script will report about the aws ec2 instances
+
+# aws ec2 instances
+
+echo "listing aws ec2"
+aws ec2 describe-instances >> aws_tracker.txt
